@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environnements
+.venv/
+venv/
+env/
+
+# Données lourdes
+data/
+datasets/
+cifar-10-batches-py/
+*.csv
+*.xlsx
+
+# Modèles entraînés
+*.pth
+*.pt
+*.h5
+*.pkl
+*.joblib
+
+# Outputs générés
+outputs/
+*/outputs/
+runs/
+logs/
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Système
+.DS_Store
+Thumbs.db
